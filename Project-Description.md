@@ -1,0 +1,1 @@
+Our project is task tracking app, which will help developers with time-management. As the time-management is a primary focus. The app also has functionality help developers collaborate with each other. The tasks can be diversified by their simplicity, developers can communicate with each other (not like in chat) but living comments about current tasks. 
